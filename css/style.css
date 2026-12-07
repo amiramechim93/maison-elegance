@@ -1,0 +1,376 @@
+/* Base commune */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f8f5ee;
+  color: #25271e;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+h1, h2, h3, .logo {
+  font-family: Georgia, serif;
+  line-height: 1.15;
+}
+
+h1, h2, h3, p {
+  margin: 0 0 1rem;
+}
+
+h1 {
+  font-size: 3rem;
+  font-weight: normal;
+}
+
+h2 {
+  font-size: 2rem;
+  font-weight: normal;
+}
+
+h3 {
+  font-size: 1.35rem;
+}
+
+a {
+  color: #424d32;
+  text-underline-offset: 0.18em;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+:focus {
+  outline: 2px solid #945029;
+  outline-offset: 3px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.conteneur {
+  width: 92%;
+  max-width: 72rem;
+  margin: 0 auto;
+}
+
+.page {
+  padding: 3rem 0;
+}
+
+.bloc {
+  padding: 2.5rem 0;
+}
+
+.lecture {
+  max-width: 43rem;
+}
+
+/* En-tête, navigation et pied de page */
+.entete {
+  padding: 1rem 0;
+  border-bottom: 1px solid #d9d3c3;
+}
+
+.logo {
+  display: inline-block;
+  width: 35%;
+  color: #25271e;
+  font-size: 1.55rem;
+  text-decoration: none;
+  vertical-align: middle;
+}
+
+nav {
+  display: inline-block;
+  width: 64%;
+  text-align: right;
+  vertical-align: middle;
+}
+
+nav ul {
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  display: inline-block;
+  margin-left: 1.25rem;
+}
+
+nav a {
+  display: inline-block;
+  padding: 0.4rem 0;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+  text-decoration: underline;
+}
+
+.pied {
+  padding: 1.5rem 0;
+  background: #2d3425;
+  color: #fffdf7;
+}
+
+.pied p {
+  margin-bottom: 0.35rem;
+}
+
+.pied a {
+  color: inherit;
+}
+
+.evitement {
+  position: absolute;
+  top: -5rem;
+  left: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: #fffdf7;
+}
+
+.evitement:focus {
+  top: 0.5rem;
+}
+
+/* Accueil */
+.banniere {
+  background: #2d3425;
+  color: #fffdf7;
+}
+
+.banniere-image {
+  display: inline-block;
+  width: 55%;
+  height: 29rem;
+  object-fit: cover;
+  vertical-align: middle;
+}
+
+.banniere-texte {
+  display: inline-block;
+  width: 44%;
+  padding: 2.5rem 4%;
+  vertical-align: middle;
+}
+
+.banniere h1 {
+  max-width: 15ch;
+  font-size: 3.4rem;
+}
+
+.bouton {
+  display: inline-block;
+  padding: 0.7rem 1.1rem;
+  border: 1px solid #3b452d;
+  background: #3b452d;
+  color: #fffdf7;
+  font: inherit;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.bouton:hover {
+  background: #252d20;
+}
+
+.banniere .bouton {
+  border-color: #f2e3cb;
+  background: #f2e3cb;
+  color: #25271e;
+}
+
+.banniere .bouton:hover {
+  background: #fffdf7;
+}
+
+.avantages {
+  margin-top: 1rem;
+  background: #e9e5d7;
+}
+
+.avantages ul,
+.valeurs {
+  margin: 0 0 1.25rem;
+  padding-left: 1.25rem;
+}
+
+.valeurs li {
+  margin-bottom: 0.65rem;
+}
+
+.introduction {
+  font-size: 1.2rem;
+}
+
+/* Cartes du catalogue et fiches */
+.carte {
+  display: inline-block;
+  width: 31%;
+  margin: 0 1.5% 1rem 0;
+  border: 1px solid #d9d3c3;
+  background: #fffdf7;
+  vertical-align: top;
+}
+
+.carte img {
+  width: 100%;
+  height: 13rem;
+  object-fit: cover;
+}
+
+.carte-texte,
+.collection {
+  padding: 1.25rem;
+}
+
+.collection {
+  border-top: 3px solid #687254;
+}
+
+.collection p {
+  margin-bottom: 0;
+}
+
+.prix {
+  color: #424d32;
+  font-size: 1.15rem;
+  font-weight: bold;
+}
+
+.fiche {
+  margin: 2rem 0;
+  padding: 1.5rem;
+  border: 1px solid #d9d3c3;
+  background: #fffdf7;
+}
+
+.fiche:target {
+  border-color: #687254;
+}
+
+.fiche img,
+.fiche-texte {
+  display: inline-block;
+  width: 47%;
+  vertical-align: top;
+}
+
+.fiche img {
+  max-height: 26rem;
+  margin-right: 4%;
+  object-fit: contain;
+  object-position: top left;
+}
+
+dt {
+  font-weight: bold;
+}
+
+dd {
+  margin: 0 0 0.6rem;
+}
+
+/* Formulaire */
+.note {
+  padding: 0.85rem 1rem;
+  border-left: 3px solid #687254;
+  background: #e9e5d7;
+}
+
+form {
+  margin: 1.25rem 0;
+  padding: 1.5rem;
+  border: 1px solid #d9d3c3;
+  background: #fffdf7;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  display: block;
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 0.55rem;
+  border: 1px solid #767769;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+#validation {
+  display: none;
+}
+
+#validation:target {
+  display: block;
+}
+
+/* Sur écran étroit, les blocs se lisent de haut en bas. */
+@media (max-width: 760px) {
+  h1, .banniere h1 {
+    font-size: 2.4rem;
+  }
+
+  .logo,
+  nav,
+  .banniere-image,
+  .banniere-texte,
+  .carte,
+  .fiche img,
+  .fiche-texte {
+    display: block;
+    width: 100%;
+  }
+
+  nav {
+    margin-top: 0.5rem;
+    text-align: left;
+  }
+
+  nav li {
+    margin: 0 0.65rem 0 0;
+  }
+
+  .banniere-image {
+    height: 16rem;
+  }
+
+  .banniere-texte {
+    padding: 1.75rem 4% 2rem;
+  }
+
+  .page,
+  .bloc {
+    padding: 1.75rem 0;
+  }
+
+  .carte {
+    margin-right: 0;
+  }
+
+  .fiche img {
+    margin: 0 0 1rem;
+  }
+
+  form, .fiche {
+    padding: 1rem;
+  }
+}

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Découvrez les collections de meubles et luminaires de Maison Élégance, une boutique fictive.">
+  <title>Accueil | Maison Élégance</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+  <header class="entete">
+    <div class="conteneur">
+      <a class="logo" href="index.html">Maison Élégance</a>
+      <nav aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html" aria-current="page">Accueil</a></li>
+          <li><a href="catalogue.html">Catalogue</a></li>
+          <li><a href="about.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <section class="banniere">
+      <img class="banniere-image" src="assets/images/salon.jpg" alt="Salon avec un canapé beige, deux fauteuils en bois et une table basse en verre">
+      <div class="banniere-texte">
+        <h1>Des meubles pour une maison à vivre</h1>
+        <p>Des assises confortables, des tables où se retrouver et des lumières douces pour les soirées à la maison.</p>
+        <a class="bouton" href="catalogue.html">Découvrir le catalogue</a>
+      </div>
+    </section>
+
+    <section class="conteneur bloc" aria-labelledby="titre-collections">
+      <h2 id="titre-collections">Nos collections</h2>
+      <div class="rangee">
+        <article class="carte collection">
+          <h3><a href="catalogue.html#salon">Salon</a></h3>
+          <p>Canapé, fauteuil et table basse pour s’installer confortablement.</p>
+        </article>
+        <article class="carte collection">
+          <h3><a href="catalogue.html#salle-a-manger">Salle à manger</a></h3>
+          <p>Une table pour recevoir et un buffet pour ranger la vaisselle.</p>
+        </article>
+        <article class="carte collection">
+          <h3><a href="catalogue.html#eclairage">Éclairage</a></h3>
+          <p>Un lampadaire pour lire ou éclairer un coin du salon.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="conteneur bloc" aria-labelledby="titre-populaires">
+      <h2 id="titre-populaires">Produits populaires</h2>
+      <div class="rangee">
+        <article class="carte">
+          <img src="assets/images/canape.jpg" alt="Canapé beige avec des coussins décoratifs" loading="lazy">
+          <div class="carte-texte">
+            <h3>Canapé Ambre</h3>
+            <p class="prix">890&nbsp;€</p>
+            <a href="produit.html#canape-ambre" aria-label="Voir la fiche – Canapé Ambre">Voir la fiche</a>
+          </div>
+        </article>
+        <article class="carte">
+          <img src="assets/images/fauteuil.jpg" alt="Fauteuil rembourré blanc avec une structure en bois" loading="lazy">
+          <div class="carte-texte">
+            <h3>Fauteuil Nacre</h3>
+            <p class="prix">320&nbsp;€</p>
+            <a href="produit.html#fauteuil-nacre" aria-label="Voir la fiche – Fauteuil Nacre">Voir la fiche</a>
+          </div>
+        </article>
+        <article class="carte">
+          <img src="assets/images/table-basse.jpg" alt="Table basse en bois avec des livres et un vase" loading="lazy">
+          <div class="carte-texte">
+            <h3>Table basse Sillage</h3>
+            <p class="prix">245&nbsp;€</p>
+            <a href="produit.html#table-basse-sillage" aria-label="Voir la fiche – Table basse Sillage">Voir la fiche</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="avantages">
+      <div class="conteneur bloc">
+        <h2>Les avantages Maison Élégance</h2>
+        <ul>
+          <li><strong>Dimensions claires</strong> pour vérifier la place chez soi.</li>
+          <li><strong>Collections assorties</strong> pour meubler une pièce progressivement.</li>
+          <li><strong>Conseils d’entretien</strong> adaptés aux matériaux présentés.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <p><strong>Maison Élégance</strong> · Projet universitaire fictif</p>
+      <a href="contact.html">Nous contacter</a>
+    </div>
+  </footer>
+</body>
+</html>

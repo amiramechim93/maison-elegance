@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Essayez le formulaire de démonstration de la boutique fictive Maison Élégance.">
+  <title>Contact | Maison Élégance</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+  <header class="entete">
+    <div class="conteneur">
+      <a class="logo" href="index.html">Maison Élégance</a>
+      <nav aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="catalogue.html">Catalogue</a></li>
+          <li><a href="about.html">À propos</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <div class="conteneur page lecture">
+      <h1>Contact</h1>
+      <p id="note-formulaire" class="note">Ce formulaire est une démonstration. Aucun message n’est envoyé. Utilisez des informations fictives pour le tester.</p>
+
+      <!-- Sans attribut name, les valeurs saisies ne sont pas ajoutées à l’URL. -->
+      <form id="formulaire" action="contact.html#validation" method="get" aria-describedby="note-formulaire">
+        <p>Tous les champs sont obligatoires, sauf le téléphone.</p>
+
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" autocomplete="off" required>
+
+        <label for="prenom">Prénom</label>
+        <input type="text" id="prenom" autocomplete="off" required>
+
+        <label for="email">Adresse email</label>
+        <input type="email" id="email" autocomplete="off" required>
+
+        <label for="telephone">Téléphone (facultatif)</label>
+        <input type="tel" id="telephone" autocomplete="off">
+
+        <label for="sujet">Sujet</label>
+        <input type="text" id="sujet" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="6" required></textarea>
+
+        <button class="bouton" type="submit">Valider la démonstration</button>
+      </form>
+
+      <p id="validation" class="note" tabindex="-1">Le navigateur a validé la saisie. Aucun message n’a été envoyé.</p>
+    </div>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <p><strong>Maison Élégance</strong> · Projet universitaire fictif</p>
+      <a href="contact.html">Nous contacter</a>
+    </div>
+  </footer>
+</body>
+</html>
