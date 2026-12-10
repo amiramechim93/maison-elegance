@@ -169,3 +169,25 @@
     --motion-press: var(--offset-0);
   }
 }
+
+@media (prefers-contrast: more) {
+  :root {
+    --color-border: var(--taupe-700);
+    --color-border-control: var(--brown-700);
+    --color-focus: var(--brown-800);
+  }
+
+  :root[data-theme="dark"] {
+    --color-border: var(--beige-300);
+    --color-border-control: var(--beige-300);
+    --color-focus: var(--ivory-0);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --color-border: var(--beige-300);
+      --color-border-control: var(--beige-300);
+      --color-focus: var(--ivory-0);
+    }
+  }
+}

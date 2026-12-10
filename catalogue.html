@@ -12,7 +12,7 @@
   <header class="site-header">
     <div class="layout-container">
       <a class="site-header__logo" href="index.html">Maison Élégance</a>
-      <nav class="site-header__nav site-nav" aria-label="Navigation principale">
+      <nav class="site-header__nav site-nav" id="navigation-principale" aria-label="Navigation principale">
         <ul class="site-nav__list">
           <li class="site-nav__item"><a class="site-nav__link" href="index.html">Accueil</a></li>
           <li class="site-nav__item"><a class="site-nav__link" href="catalogue.html" aria-current="page">Catalogue</a></li>
@@ -35,11 +35,11 @@
       <h1>Catalogue</h1>
       <p>Six idées pour meubler et éclairer votre intérieur. Les prix sont fictifs.</p>
 
-      <section class="layout-section" id="salon">
+      <section class="layout-section catalogue-products" id="salon">
         <h2>Salon</h2>
         <div class="layout-card-row">
           <article class="product-card product-card--featured">
-            <img class="product-card__image" src="assets/images/canape.jpg" alt="Canapé beige avec des coussins décoratifs" loading="lazy">
+            <picture class="product-card__media"><source type="image/jpeg" srcset="assets/images/responsive/canape-480.jpg 480w, assets/images/responsive/canape-720.jpg 720w" sizes="(min-width: 64rem) 28vw, (min-width: 48rem) 44vw, 92vw"><img class="product-card__image" src="assets/images/canape.jpg" alt="Canapé beige avec des coussins décoratifs" loading="lazy" srcset="assets/images/responsive/canape-480.jpg 480w, assets/images/responsive/canape-720.jpg 720w, assets/images/canape.jpg 900w" sizes="(min-width: 64rem) 28vw, (min-width: 48rem) 44vw, 92vw" width="900" height="1350" decoding="async"></picture>
             <div class="product-card__body">
               <span class="badge">Populaire</span>
               <h3 class="product-card__title">Canapé Ambre</h3>
@@ -48,7 +48,7 @@
             </div>
           </article>
           <article class="product-card product-card--featured">
-            <img class="product-card__image" src="assets/images/fauteuil.jpg" alt="Fauteuil rembourré blanc avec une structure en bois" loading="lazy">
+            <picture class="product-card__media"><source type="image/jpeg" srcset="assets/images/responsive/fauteuil-480.jpg 480w, assets/images/responsive/fauteuil-720.jpg 720w" sizes="(min-width: 64rem) 28vw, (min-width: 48rem) 44vw, 92vw"><img class="product-card__image" src="assets/images/fauteuil.jpg" alt="Fauteuil rembourré blanc avec une structure en bois" loading="lazy" srcset="assets/images/responsive/fauteuil-480.jpg 480w, assets/images/responsive/fauteuil-720.jpg 720w, assets/images/fauteuil.jpg 900w" sizes="(min-width: 64rem) 28vw, (min-width: 48rem) 44vw, 92vw" width="900" height="1350" decoding="async"></picture>
             <div class="product-card__body">
               <span class="badge">Populaire</span>
               <h3 class="product-card__title">Fauteuil Nacre</h3>
@@ -57,7 +57,7 @@
             </div>
           </article>
           <article class="product-card product-card--featured">
-            <img class="product-card__image" src="assets/images/table-basse.jpg" alt="Table basse en bois avec des livres et un vase" loading="lazy">
+            <picture class="product-card__media"><source type="image/jpeg" srcset="assets/images/responsive/table-basse-480.jpg 480w, assets/images/responsive/table-basse-720.jpg 720w" sizes="(min-width: 64rem) 28vw, (min-width: 48rem) 44vw, 92vw"><img class="product-card__image" src="assets/images/table-basse.jpg" alt="Table basse en bois avec des livres et un vase" loading="lazy" srcset="assets/images/responsive/table-basse-480.jpg 480w, assets/images/responsive/table-basse-720.jpg 720w, assets/images/table-basse.jpg 900w" sizes="(min-width: 64rem) 28vw, (min-width: 48rem) 44vw, 92vw" width="900" height="600" decoding="async"></picture>
             <div class="product-card__body">
               <span class="badge">Populaire</span>
               <h3 class="product-card__title">Table basse Sillage</h3>
@@ -68,11 +68,11 @@
         </div>
       </section>
 
-      <section class="layout-section" id="salle-a-manger">
+      <section class="layout-section catalogue-products" id="salle-a-manger">
         <h2>Salle à manger</h2>
         <div class="layout-card-row">
           <article class="product-card">
-            <img class="product-card__image" src="assets/images/table-repas.jpg" alt="Table à manger en bois entourée de chaises" loading="lazy">
+            <picture class="product-card__media"><source type="image/jpeg" srcset="assets/images/responsive/table-repas-480.jpg 480w, assets/images/responsive/table-repas-720.jpg 720w" sizes="(min-width: 64rem) 28vw, (min-width: 48rem) 44vw, 92vw"><img class="product-card__image" src="assets/images/table-repas.jpg" alt="Table à manger en bois entourée de chaises" loading="lazy" srcset="assets/images/responsive/table-repas-480.jpg 480w, assets/images/responsive/table-repas-720.jpg 720w, assets/images/table-repas.jpg 900w" sizes="(min-width: 64rem) 28vw, (min-width: 48rem) 44vw, 92vw" width="900" height="1440" decoding="async"></picture>
             <div class="product-card__body">
               <h3 class="product-card__title">Table de repas Orme</h3>
               <p class="product-card__price">640&nbsp;€</p>
@@ -80,7 +80,7 @@
             </div>
           </article>
           <article class="product-card">
-            <img class="product-card__image" src="assets/images/buffet.jpg" alt="Buffet en bois avec une lampe et des objets décoratifs" loading="lazy">
+            <picture class="product-card__media"><source type="image/jpeg" srcset="assets/images/responsive/buffet-480.jpg 480w, assets/images/responsive/buffet-720.jpg 720w" sizes="(min-width: 64rem) 28vw, (min-width: 48rem) 44vw, 92vw"><img class="product-card__image" src="assets/images/buffet.jpg" alt="Buffet en bois avec une lampe et des objets décoratifs" loading="lazy" srcset="assets/images/responsive/buffet-480.jpg 480w, assets/images/responsive/buffet-720.jpg 720w, assets/images/buffet.jpg 900w" sizes="(min-width: 64rem) 28vw, (min-width: 48rem) 44vw, 92vw" width="900" height="1125" decoding="async"></picture>
             <div class="product-card__body">
               <h3 class="product-card__title">Buffet Dune</h3>
               <p class="product-card__price">560&nbsp;€</p>
@@ -90,11 +90,11 @@
         </div>
       </section>
 
-      <section class="layout-section" id="eclairage">
+      <section class="layout-section catalogue-products" id="eclairage">
         <h2>Éclairage</h2>
         <div class="layout-card-row">
           <article class="product-card">
-            <img class="product-card__image" src="assets/images/lampadaire.jpg" alt="Lampadaire courbé à abat-jour plissé près d’un fauteuil" loading="lazy">
+            <picture class="product-card__media"><source type="image/jpeg" srcset="assets/images/responsive/lampadaire-480.jpg 480w, assets/images/responsive/lampadaire-720.jpg 720w" sizes="(min-width: 64rem) 28vw, (min-width: 48rem) 44vw, 92vw"><img class="product-card__image" src="assets/images/lampadaire.jpg" alt="Lampadaire courbé à abat-jour plissé près d’un fauteuil" loading="lazy" srcset="assets/images/responsive/lampadaire-480.jpg 480w, assets/images/responsive/lampadaire-720.jpg 720w, assets/images/lampadaire.jpg 900w" sizes="(min-width: 64rem) 28vw, (min-width: 48rem) 44vw, 92vw" width="900" height="1350" decoding="async"></picture>
             <div class="product-card__body">
               <h3 class="product-card__title">Lampadaire Lune</h3>
               <p class="product-card__price">185&nbsp;€</p>
@@ -112,5 +112,6 @@
       <a class="site-footer__link" href="contact.html">Nous contacter</a>
     </div>
   </footer>
+  <script type="module" src="js/main.js"></script>
 </body>
 </html>

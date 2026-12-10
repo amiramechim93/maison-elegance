@@ -134,3 +134,11 @@ Les cartes du catalogue se suivent en une colonne. Dans une fiche, la photo pré
 ## Direction visuelle
 
 Palette ivoire, beige, taupe, marron et noir doux. Le thème sombre adapte les surfaces, les textes et les bordures par les tokens sémantiques. Georgia sert aux titres, Arial au texte courant. Les cartes reçoivent des bordures discrètes et les liens soulignés restent repérables. Les croquis conservent le principe de disposition de la v1.0. Le fil d’Ariane prend place au-dessus du titre sur les pages intérieures.
+
+## Évolutions V3 et V4
+
+La V3 conserve les cinq pages et leur contenu, avec une base mobile-first, Flexbox pour les rangées unidimensionnelles, Grid pour les cartes/fiches, des seuils de 48 rem et 64 rem et une container query sur les cartes produits. Les images JPEG originales servent de replis ; des variantes responsives sont référencées par `picture`, `source`, `srcset` et `sizes`.
+
+La V4 ajoute les modules ES natifs dans `js/`. Le menu mobile, le thème manuel, la recherche/filtrage et les messages de validation sont activés progressivement. Les produits et leurs liens restent dans le HTML ; le formulaire demeure une simulation sans transmission ni stockage de saisie. Les détails d’implémentation et les limites de vérification sont dans [le guide pédagogique V3/V4](guide-v3-v4.md).
+
+Les supports de cours des chapitres 3 et 4 n’étaient pas présents dans le dépôt à la date de l’audit.

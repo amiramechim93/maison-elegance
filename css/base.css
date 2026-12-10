@@ -14,11 +14,11 @@ h1, h2, h3 {
 }
 
 h1 {
-  font-size: var(--font-size-page);
+  font-size: clamp(var(--font-size-compact-title), 4vw, var(--font-size-page));
 }
 
 h2 {
-  font-size: var(--font-size-section);
+  font-size: clamp(var(--font-size-subheading), 3vw, var(--font-size-section));
 }
 
 h3 {
@@ -41,10 +41,4 @@ a {
 :focus-visible {
   outline: 2px solid var(--color-focus);
   outline-offset: 3px;
-}
-
-@media (max-width: 760px) {
-  h1 {
-    font-size: var(--font-size-compact-title);
-  }
 }

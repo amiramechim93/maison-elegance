@@ -12,7 +12,7 @@
   <header class="site-header">
     <div class="layout-container">
       <a class="site-header__logo" href="index.html">Maison Élégance</a>
-      <nav class="site-header__nav site-nav" aria-label="Navigation principale">
+      <nav class="site-header__nav site-nav" id="navigation-principale" aria-label="Navigation principale">
         <ul class="site-nav__list">
           <li class="site-nav__item"><a class="site-nav__link" href="index.html">Accueil</a></li>
           <li class="site-nav__item"><a class="site-nav__link" href="catalogue.html">Catalogue</a></li>
@@ -41,37 +41,44 @@
 
         <div class="form-field">
           <label class="form-field__label" for="nom">Nom</label>
-          <input class="form-field__control" type="text" id="nom" autocomplete="off" required>
+          <input class="form-field__control" type="text" id="nom" autocomplete="family-name" required>
+          <span class="form-field__error" id="nom-error" hidden></span>
         </div>
 
         <div class="form-field">
           <label class="form-field__label" for="prenom">Prénom</label>
-          <input class="form-field__control" type="text" id="prenom" autocomplete="off" required>
+          <input class="form-field__control" type="text" id="prenom" autocomplete="given-name" required>
+          <span class="form-field__error" id="prenom-error" hidden></span>
         </div>
 
         <div class="form-field">
           <label class="form-field__label" for="email">Adresse email</label>
-          <input class="form-field__control" type="email" id="email" autocomplete="off" required>
+          <input class="form-field__control" type="email" id="email" autocomplete="email" required>
+          <span class="form-field__error" id="email-error" hidden></span>
         </div>
 
         <div class="form-field">
           <label class="form-field__label" for="telephone">Téléphone (facultatif)</label>
-          <input class="form-field__control" type="tel" id="telephone" autocomplete="off">
+          <input class="form-field__control" type="tel" id="telephone" autocomplete="tel">
+          <span class="form-field__error" id="telephone-error" hidden></span>
         </div>
 
         <div class="form-field">
           <label class="form-field__label" for="sujet">Sujet</label>
-          <input class="form-field__control" type="text" id="sujet" required>
+          <input class="form-field__control" type="text" id="sujet" autocomplete="off" required>
+          <span class="form-field__error" id="sujet-error" hidden></span>
         </div>
 
         <div class="form-field">
           <label class="form-field__label" for="message">Message</label>
           <textarea class="form-field__control form-field__control--multiline" id="message" rows="6" required></textarea>
+          <span class="form-field__error" id="message-error" hidden></span>
         </div>
 
         <button class="button button--primary" type="submit">Valider la démonstration</button>
       </form>
 
+      <p id="form-status" class="form-status" role="status" aria-live="polite" aria-atomic="true"></p>
       <p id="validation" class="form-notice form-notice--confirmation" tabindex="-1">Le navigateur a validé la saisie. Aucun message n’a été envoyé.</p>
     </div>
   </main>
@@ -82,5 +89,6 @@
       <a class="site-footer__link" href="contact.html">Nous contacter</a>
     </div>
   </footer>
+  <script type="module" src="js/main.js"></script>
 </body>
 </html>

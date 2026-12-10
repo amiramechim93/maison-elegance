@@ -12,7 +12,7 @@
   <header class="site-header">
     <div class="layout-container">
       <a class="site-header__logo" href="index.html">Maison Élégance</a>
-      <nav class="site-header__nav site-nav" aria-label="Navigation principale">
+      <nav class="site-header__nav site-nav" id="navigation-principale" aria-label="Navigation principale">
         <ul class="site-nav__list">
           <li class="site-nav__item"><a class="site-nav__link" href="index.html">Accueil</a></li>
           <li class="site-nav__item"><a class="site-nav__link" href="catalogue.html" aria-current="location">Catalogue</a></li>
@@ -39,7 +39,7 @@
       <!-- Chaque lien du catalogue arrive sur l’article dont l’id correspond à son ancre. -->
       <article class="product-detail" id="canape-ambre">
         <h2>Canapé Ambre</h2>
-        <img class="product-detail__image" src="assets/images/canape.jpg" alt="Canapé beige avec des coussins décoratifs" loading="lazy">
+        <picture class="product-detail__media"><source type="image/jpeg" srcset="assets/images/responsive/canape-480.jpg 480w, assets/images/responsive/canape-720.jpg 720w" sizes="(min-width: 48rem) 42vw, 92vw"><img class="product-detail__image" src="assets/images/canape.jpg" alt="Canapé beige avec des coussins décoratifs" loading="lazy" srcset="assets/images/responsive/canape-480.jpg 480w, assets/images/responsive/canape-720.jpg 720w, assets/images/canape.jpg 900w" sizes="(min-width: 48rem) 42vw, 92vw" width="900" height="1350" decoding="async"></picture>
         <div class="product-detail__body">
           <p class="product-detail__price">890&nbsp;€</p>
           <p>Un canapé trois places aux formes souples, conçu pour les soirées de lecture et les moments partagés.</p>
@@ -55,7 +55,7 @@
 
       <article class="product-detail" id="fauteuil-nacre">
         <h2>Fauteuil Nacre</h2>
-        <img class="product-detail__image" src="assets/images/fauteuil.jpg" alt="Fauteuil rembourré blanc avec une structure en bois" loading="lazy">
+        <picture class="product-detail__media"><source type="image/jpeg" srcset="assets/images/responsive/fauteuil-480.jpg 480w, assets/images/responsive/fauteuil-720.jpg 720w" sizes="(min-width: 48rem) 42vw, 92vw"><img class="product-detail__image" src="assets/images/fauteuil.jpg" alt="Fauteuil rembourré blanc avec une structure en bois" loading="lazy" srcset="assets/images/responsive/fauteuil-480.jpg 480w, assets/images/responsive/fauteuil-720.jpg 720w, assets/images/fauteuil.jpg 900w" sizes="(min-width: 48rem) 42vw, 92vw" width="900" height="1350" decoding="async"></picture>
         <div class="product-detail__body">
           <p class="product-detail__price">320&nbsp;€</p>
           <p>Un fauteuil aux accoudoirs en bois, avec une assise claire pour aménager un coin lecture.</p>
@@ -71,7 +71,7 @@
 
       <article class="product-detail" id="table-basse-sillage">
         <h2>Table basse Sillage</h2>
-        <img class="product-detail__image" src="assets/images/table-basse.jpg" alt="Table basse en bois avec des livres et un vase" loading="lazy">
+        <picture class="product-detail__media"><source type="image/jpeg" srcset="assets/images/responsive/table-basse-480.jpg 480w, assets/images/responsive/table-basse-720.jpg 720w" sizes="(min-width: 48rem) 42vw, 92vw"><img class="product-detail__image" src="assets/images/table-basse.jpg" alt="Table basse en bois avec des livres et un vase" loading="lazy" srcset="assets/images/responsive/table-basse-480.jpg 480w, assets/images/responsive/table-basse-720.jpg 720w, assets/images/table-basse.jpg 900w" sizes="(min-width: 48rem) 42vw, 92vw" width="900" height="600" decoding="async"></picture>
         <div class="product-detail__body">
           <p class="product-detail__price">245&nbsp;€</p>
           <p>Un plateau en bois qui laisse apparaître le veinage et offre une place aux livres et aux objets du quotidien.</p>
@@ -87,7 +87,7 @@
 
       <article class="product-detail" id="table-orme">
         <h2>Table de repas Orme</h2>
-        <img class="product-detail__image" src="assets/images/table-repas.jpg" alt="Table à manger en bois entourée de chaises" loading="lazy">
+        <picture class="product-detail__media"><source type="image/jpeg" srcset="assets/images/responsive/table-repas-480.jpg 480w, assets/images/responsive/table-repas-720.jpg 720w" sizes="(min-width: 48rem) 42vw, 92vw"><img class="product-detail__image" src="assets/images/table-repas.jpg" alt="Table à manger en bois entourée de chaises" loading="lazy" srcset="assets/images/responsive/table-repas-480.jpg 480w, assets/images/responsive/table-repas-720.jpg 720w, assets/images/table-repas.jpg 900w" sizes="(min-width: 48rem) 42vw, 92vw" width="900" height="1440" decoding="async"></picture>
         <div class="product-detail__body">
           <p class="product-detail__price">640&nbsp;€</p>
           <p>Une table en bois autour de laquelle six personnes peuvent s’installer pour partager un repas.</p>
@@ -103,7 +103,7 @@
 
       <article class="product-detail" id="buffet-dune">
         <h2>Buffet Dune</h2>
-        <img class="product-detail__image" src="assets/images/buffet.jpg" alt="Buffet en bois avec une lampe et des objets décoratifs" loading="lazy">
+        <picture class="product-detail__media"><source type="image/jpeg" srcset="assets/images/responsive/buffet-480.jpg 480w, assets/images/responsive/buffet-720.jpg 720w" sizes="(min-width: 48rem) 42vw, 92vw"><img class="product-detail__image" src="assets/images/buffet.jpg" alt="Buffet en bois avec une lampe et des objets décoratifs" loading="lazy" srcset="assets/images/responsive/buffet-480.jpg 480w, assets/images/responsive/buffet-720.jpg 720w, assets/images/buffet.jpg 900w" sizes="(min-width: 48rem) 42vw, 92vw" width="900" height="1125" decoding="async"></picture>
         <div class="product-detail__body">
           <p class="product-detail__price">560&nbsp;€</p>
           <p>Un meuble bas pour ranger la vaisselle et garder quelques objets à portée de main sur le dessus.</p>
@@ -119,7 +119,7 @@
 
       <article class="product-detail" id="lampadaire-lune">
         <h2>Lampadaire Lune</h2>
-        <img class="product-detail__image" src="assets/images/lampadaire.jpg" alt="Lampadaire courbé à abat-jour plissé près d’un fauteuil" loading="lazy">
+        <picture class="product-detail__media"><source type="image/jpeg" srcset="assets/images/responsive/lampadaire-480.jpg 480w, assets/images/responsive/lampadaire-720.jpg 720w" sizes="(min-width: 48rem) 42vw, 92vw"><img class="product-detail__image" src="assets/images/lampadaire.jpg" alt="Lampadaire courbé à abat-jour plissé près d’un fauteuil" loading="lazy" srcset="assets/images/responsive/lampadaire-480.jpg 480w, assets/images/responsive/lampadaire-720.jpg 720w, assets/images/lampadaire.jpg 900w" sizes="(min-width: 48rem) 42vw, 92vw" width="900" height="1350" decoding="async"></picture>
         <div class="product-detail__body">
           <p class="product-detail__price">185&nbsp;€</p>
           <p>Une lampe sur pied à bras courbe qui éclaire un coin lecture depuis le côté du fauteuil.</p>
@@ -141,5 +141,6 @@
       <a class="site-footer__link" href="contact.html">Nous contacter</a>
     </div>
   </footer>
+  <script type="module" src="js/main.js"></script>
 </body>
 </html>

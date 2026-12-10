@@ -11,3 +11,7 @@ Les photos illustrent des produits fictifs. Elles proviennent d’Unsplash et so
 | `table-repas.jpg` | [Zoshua Colah – table de repas](https://unsplash.com/photos/a-dining-room-with-a-wooden-table-and-chairs-HjaQi_6Sxrc) |
 | `buffet.jpg` | [Imani Bahati – buffet](https://unsplash.com/photos/modern-wooden-sideboard-with-decorative-items-and-lamp-UrQeWGobTnI) |
 | `lampadaire.jpg` | [David Kristianto – lampadaire](https://unsplash.com/photos/floor-lamp-and-tan-leather-armchair-Um_dxFm30Ro) |
+
+## Variantes responsives générées pour V3
+
+Les fichiers originaux ci-dessus sont conservés tels quels. Le projet comprend des variantes JPEG locales générées par redimensionnement, sans nouveau cadrage : 480 et 720 px de large pour les photos produits ; 640, 960 et 1280 px pour `salon.jpg`. Elles se trouvent dans `assets/images/responsive/` et sont utilisées par les éléments `picture` des pages. Aucun fichier WebP n’a été créé, l’encodeur correspondant n’étant pas disponible. Les images adaptées n’ont pas été comparées visuellement dans un navigateur au cours de cette session.
