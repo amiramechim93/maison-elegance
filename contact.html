@@ -5,81 +5,62 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Essayez le formulaire de démonstration de la boutique fictive Maison Élégance.">
   <title>Contact | Maison Élégance</title>
-  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <a class="u-skip-link" href="#contenu">Aller au contenu</a>
-  <header class="site-header">
-    <div class="layout-container">
-      <a class="site-header__logo" href="index.html">Maison Élégance</a>
-      <nav class="site-header__nav site-nav" aria-label="Navigation principale">
-        <ul class="site-nav__list">
-          <li class="site-nav__item"><a class="site-nav__link" href="index.html">Accueil</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="catalogue.html">Catalogue</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="about.html">À propos</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="contact.html" aria-current="page">Contact</a></li>
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+  <header class="entete">
+    <div class="conteneur">
+      <a class="logo" href="index.html">Maison Élégance</a>
+      <nav aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="catalogue.html">Catalogue</a></li>
+          <li><a href="about.html">À propos</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main id="contenu" tabindex="-1">
-    <div class="layout-container layout-page layout-reading">
-      <nav class="breadcrumb" aria-label="Fil d’Ariane">
-        <ol class="breadcrumb__list">
-          <li class="breadcrumb__item"><a href="index.html">Accueil</a></li>
-          <li class="breadcrumb__item"><span class="breadcrumb__separator" aria-hidden="true">›</span> <span aria-current="page">Contact</span></li>
-        </ol>
-      </nav>
-
+    <div class="conteneur page lecture">
       <h1>Contact</h1>
-      <p id="note-formulaire" class="form-notice">Ce formulaire est une démonstration. Aucun message n’est envoyé. Utilisez des informations fictives pour le tester.</p>
+      <p id="note-formulaire" class="note">Ce formulaire est une démonstration. Aucun message n’est envoyé. Utilisez des informations fictives pour le tester.</p>
 
       <!-- Sans attribut name, les valeurs saisies ne sont pas ajoutées à l’URL. -->
-      <form class="contact-form" id="formulaire" action="contact.html#validation" method="get" aria-describedby="note-formulaire">
+      <form id="formulaire" action="contact.html#validation" method="get" aria-describedby="note-formulaire">
         <p>Tous les champs sont obligatoires, sauf le téléphone.</p>
 
-        <div class="form-field">
-          <label class="form-field__label" for="nom">Nom</label>
-          <input class="form-field__control" type="text" id="nom" autocomplete="off" required>
-        </div>
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" autocomplete="off" required>
 
-        <div class="form-field">
-          <label class="form-field__label" for="prenom">Prénom</label>
-          <input class="form-field__control" type="text" id="prenom" autocomplete="off" required>
-        </div>
+        <label for="prenom">Prénom</label>
+        <input type="text" id="prenom" autocomplete="off" required>
 
-        <div class="form-field">
-          <label class="form-field__label" for="email">Adresse email</label>
-          <input class="form-field__control" type="email" id="email" autocomplete="off" required>
-        </div>
+        <label for="email">Adresse email</label>
+        <input type="email" id="email" autocomplete="off" required>
 
-        <div class="form-field">
-          <label class="form-field__label" for="telephone">Téléphone (facultatif)</label>
-          <input class="form-field__control" type="tel" id="telephone" autocomplete="off">
-        </div>
+        <label for="telephone">Téléphone (facultatif)</label>
+        <input type="tel" id="telephone" autocomplete="off">
 
-        <div class="form-field">
-          <label class="form-field__label" for="sujet">Sujet</label>
-          <input class="form-field__control" type="text" id="sujet" required>
-        </div>
+        <label for="sujet">Sujet</label>
+        <input type="text" id="sujet" required>
 
-        <div class="form-field">
-          <label class="form-field__label" for="message">Message</label>
-          <textarea class="form-field__control form-field__control--multiline" id="message" rows="6" required></textarea>
-        </div>
+        <label for="message">Message</label>
+        <textarea id="message" rows="6" required></textarea>
 
-        <button class="button button--primary" type="submit">Valider la démonstration</button>
+        <button class="bouton" type="submit">Valider la démonstration</button>
       </form>
 
-      <p id="validation" class="form-notice form-notice--confirmation" tabindex="-1">Le navigateur a validé la saisie. Aucun message n’a été envoyé.</p>
+      <p id="validation" class="note" tabindex="-1">Le navigateur a validé la saisie. Aucun message n’a été envoyé.</p>
     </div>
   </main>
 
-  <footer class="site-footer">
-    <div class="layout-container">
-      <p class="site-footer__copy"><strong>Maison Élégance</strong> · Projet universitaire fictif</p>
-      <a class="site-footer__link" href="contact.html">Nous contacter</a>
+  <footer class="pied">
+    <div class="conteneur">
+      <p><strong>Maison Élégance</strong> · Projet universitaire fictif</p>
+      <a href="contact.html">Nous contacter</a>
     </div>
   </footer>
 </body>

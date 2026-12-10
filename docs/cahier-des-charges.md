@@ -1,4 +1,4 @@
-# Cahier des charges — Maison Élégance v2.0
+# Cahier des charges — Maison Élégance v1.0
 
 ## Idée du projet
 
@@ -26,7 +26,7 @@ Particuliers qui cherchent des idées pour aménager leur intérieur. Ils souhai
 | À propos | Présentation de la marque, histoire fictive, valeurs et engagements. |
 | Contact | Formulaire de démonstration à six champs, avec validation par le navigateur et confirmation locale. |
 
-La v2.0 conserve la consultation et la simulation de contact. Elle introduit un fil d’Ariane sur les pages intérieures, des badges pour les produits populaires et deux thèmes CSS. Le panier, le paiement, les comptes, les filtres et l’envoi de messages sont hors périmètre. Le site repose sur HTML5 et CSS3, sans framework, JavaScript ni stockage.
+La v1.0 couvre la consultation et la simulation de contact. Le panier, le paiement, les comptes, les filtres et l’envoi de messages sont hors périmètre. Le site repose sur HTML5 et CSS3, sans framework, JavaScript ni stockage.
 
 ## Arborescence des pages
 
@@ -52,24 +52,18 @@ maison-elegance/
 ├── about.html
 ├── contact.html
 ├── css/
-│   ├── main.css
-│   ├── reset.css
-│   ├── tokens.css
-│   ├── base.css
-│   ├── layout.css
-│   ├── components.css
-│   └── utilities.css
+│   └── style.css
 ├── assets/
 │   ├── images/
 │   │   └── sept photos au format JPEG
 │   └── icons/
 ├── docs/
-│   ├── cahier-des-charges.md
-│   └── credits-images.md
+    ├── cahier-des-charges.md
+    └── credits-images.md
 └── README.md
 ```
 
-Les fichiers HTML sont au même niveau pour simplifier les liens relatifs. Une feuille commune, `main.css`, charge les couches de style. Le dossier `assets/icons/` est réservé aux icônes. Le logo est un lien textuel.
+Les fichiers HTML sont au même niveau pour simplifier les liens relatifs. La feuille CSS partagée regroupe l’apparence des pages. Le dossier `assets/icons/` est réservé aux icônes. Le logo de la v1.0 est un lien textuel.
 
 ## Zoning
 
@@ -133,4 +127,4 @@ Les cartes du catalogue se suivent en une colonne. Dans une fiche, la photo pré
 
 ## Direction visuelle
 
-Palette ivoire, beige, taupe, marron et noir doux. Le thème sombre adapte les surfaces, les textes et les bordures par les tokens sémantiques. Georgia sert aux titres, Arial au texte courant. Les cartes reçoivent des bordures discrètes et les liens soulignés restent repérables. Les croquis conservent le principe de disposition de la v1.0. Le fil d’Ariane prend place au-dessus du titre sur les pages intérieures.
+Fond crème, vert olive profond pour la bannière et le pied de page, photographies d’intérieurs, titres en Georgia et textes en Arial. Les prix et les liens restent identifiables grâce au poids du texte et au soulignement.
