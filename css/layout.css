@@ -1,0 +1,94 @@
+/* La disposition en ligne et le seuil mobile reprennent le principe de la v1. */
+.layout-container {
+  width: 92%;
+  max-width: 72rem;
+  margin-inline: auto;
+}
+
+.layout-page {
+  padding-block: var(--space-page);
+}
+
+.layout-section {
+  padding-block: var(--space-section);
+}
+
+.layout-reading {
+  max-width: 43rem;
+}
+
+.layout-card-row > * {
+  display: inline-block;
+  width: 31%;
+  margin: 0 1.5% var(--space-flow) 0;
+  vertical-align: top;
+}
+
+.site-header__logo {
+  display: inline-block;
+  width: 35%;
+  vertical-align: middle;
+}
+
+.site-header__nav {
+  display: inline-block;
+  width: 64%;
+  text-align: right;
+  vertical-align: middle;
+}
+
+.hero__image,
+.hero__content {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.hero__image {
+  width: 55%;
+}
+
+.hero__content {
+  width: 44%;
+}
+
+.product-detail__image,
+.product-detail__body {
+  display: inline-block;
+  width: 47%;
+  vertical-align: top;
+}
+
+.product-detail__image {
+  margin-right: 4%;
+}
+
+@media (max-width: 760px) {
+  .layout-page,
+  .layout-section {
+    padding-block: var(--space-section-compact);
+  }
+
+  .layout-card-row > *,
+  .site-header__logo,
+  .site-header__nav,
+  .hero__image,
+  .hero__content,
+  .product-detail__image,
+  .product-detail__body {
+    display: block;
+    width: 100%;
+  }
+
+  .layout-card-row > * {
+    margin-right: 0;
+  }
+
+  .site-header__nav {
+    margin-top: var(--space-inline);
+    text-align: left;
+  }
+
+  .product-detail__image {
+    margin: 0 0 var(--space-flow);
+  }
+}

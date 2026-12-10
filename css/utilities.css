@@ -1,0 +1,15 @@
+/* Le premier lien du clavier devient visible à la prise de focus. */
+.u-skip-link {
+  position: absolute;
+  z-index: 1;
+  top: -5rem;
+  left: var(--space-inline);
+  padding: var(--space-inline) var(--space-flow);
+  border-radius: var(--radius-control);
+  background: var(--color-surface);
+  color: var(--color-primary);
+
+  &:focus {
+    top: var(--space-inline);
+  }
+}

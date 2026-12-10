@@ -5,89 +5,99 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Parcourez les six produits fictifs du catalogue Maison Élégance.">
   <title>Catalogue | Maison Élégance</title>
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/main.css">
 </head>
 <body>
-  <a class="evitement" href="#contenu">Aller au contenu</a>
-  <header class="entete">
-    <div class="conteneur">
-      <a class="logo" href="index.html">Maison Élégance</a>
-      <nav aria-label="Navigation principale">
-        <ul>
-          <li><a href="index.html">Accueil</a></li>
-          <li><a href="catalogue.html" aria-current="page">Catalogue</a></li>
-          <li><a href="about.html">À propos</a></li>
-          <li><a href="contact.html">Contact</a></li>
+  <a class="u-skip-link" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <div class="layout-container">
+      <a class="site-header__logo" href="index.html">Maison Élégance</a>
+      <nav class="site-header__nav site-nav" aria-label="Navigation principale">
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a class="site-nav__link" href="index.html">Accueil</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="catalogue.html" aria-current="page">Catalogue</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="about.html">À propos</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="contact.html">Contact</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main id="contenu" tabindex="-1">
-    <div class="conteneur page">
+    <div class="layout-container layout-page">
+      <nav class="breadcrumb" aria-label="Fil d’Ariane">
+        <ol class="breadcrumb__list">
+          <li class="breadcrumb__item"><a href="index.html">Accueil</a></li>
+          <li class="breadcrumb__item"><span class="breadcrumb__separator" aria-hidden="true">›</span> <span aria-current="page">Catalogue</span></li>
+        </ol>
+      </nav>
+
       <h1>Catalogue</h1>
       <p>Six idées pour meubler et éclairer votre intérieur. Les prix sont fictifs.</p>
 
-      <section class="bloc" id="salon">
+      <section class="layout-section" id="salon">
         <h2>Salon</h2>
-        <div class="rangee">
-          <article class="carte">
-            <img src="assets/images/canape.jpg" alt="Canapé beige avec des coussins décoratifs" loading="lazy">
-            <div class="carte-texte">
-              <h3>Canapé Ambre</h3>
-              <p class="prix">890&nbsp;€</p>
+        <div class="layout-card-row">
+          <article class="product-card product-card--featured">
+            <img class="product-card__image" src="assets/images/canape.jpg" alt="Canapé beige avec des coussins décoratifs" loading="lazy">
+            <div class="product-card__body">
+              <span class="badge">Populaire</span>
+              <h3 class="product-card__title">Canapé Ambre</h3>
+              <p class="product-card__price">890&nbsp;€</p>
               <a href="produit.html#canape-ambre" aria-label="Voir la fiche – Canapé Ambre">Voir la fiche</a>
             </div>
           </article>
-          <article class="carte">
-            <img src="assets/images/fauteuil.jpg" alt="Fauteuil rembourré blanc avec une structure en bois" loading="lazy">
-            <div class="carte-texte">
-              <h3>Fauteuil Nacre</h3>
-              <p class="prix">320&nbsp;€</p>
+          <article class="product-card product-card--featured">
+            <img class="product-card__image" src="assets/images/fauteuil.jpg" alt="Fauteuil rembourré blanc avec une structure en bois" loading="lazy">
+            <div class="product-card__body">
+              <span class="badge">Populaire</span>
+              <h3 class="product-card__title">Fauteuil Nacre</h3>
+              <p class="product-card__price">320&nbsp;€</p>
               <a href="produit.html#fauteuil-nacre" aria-label="Voir la fiche – Fauteuil Nacre">Voir la fiche</a>
             </div>
           </article>
-          <article class="carte">
-            <img src="assets/images/table-basse.jpg" alt="Table basse en bois avec des livres et un vase" loading="lazy">
-            <div class="carte-texte">
-              <h3>Table basse Sillage</h3>
-              <p class="prix">245&nbsp;€</p>
+          <article class="product-card product-card--featured">
+            <img class="product-card__image" src="assets/images/table-basse.jpg" alt="Table basse en bois avec des livres et un vase" loading="lazy">
+            <div class="product-card__body">
+              <span class="badge">Populaire</span>
+              <h3 class="product-card__title">Table basse Sillage</h3>
+              <p class="product-card__price">245&nbsp;€</p>
               <a href="produit.html#table-basse-sillage" aria-label="Voir la fiche – Table basse Sillage">Voir la fiche</a>
             </div>
           </article>
         </div>
       </section>
 
-      <section class="bloc" id="salle-a-manger">
+      <section class="layout-section" id="salle-a-manger">
         <h2>Salle à manger</h2>
-        <div class="rangee">
-          <article class="carte">
-            <img src="assets/images/table-repas.jpg" alt="Table à manger en bois entourée de chaises" loading="lazy">
-            <div class="carte-texte">
-              <h3>Table de repas Orme</h3>
-              <p class="prix">640&nbsp;€</p>
+        <div class="layout-card-row">
+          <article class="product-card">
+            <img class="product-card__image" src="assets/images/table-repas.jpg" alt="Table à manger en bois entourée de chaises" loading="lazy">
+            <div class="product-card__body">
+              <h3 class="product-card__title">Table de repas Orme</h3>
+              <p class="product-card__price">640&nbsp;€</p>
               <a href="produit.html#table-orme" aria-label="Voir la fiche – Table de repas Orme">Voir la fiche</a>
             </div>
           </article>
-          <article class="carte">
-            <img src="assets/images/buffet.jpg" alt="Buffet en bois avec une lampe et des objets décoratifs" loading="lazy">
-            <div class="carte-texte">
-              <h3>Buffet Dune</h3>
-              <p class="prix">560&nbsp;€</p>
+          <article class="product-card">
+            <img class="product-card__image" src="assets/images/buffet.jpg" alt="Buffet en bois avec une lampe et des objets décoratifs" loading="lazy">
+            <div class="product-card__body">
+              <h3 class="product-card__title">Buffet Dune</h3>
+              <p class="product-card__price">560&nbsp;€</p>
               <a href="produit.html#buffet-dune" aria-label="Voir la fiche – Buffet Dune">Voir la fiche</a>
             </div>
           </article>
         </div>
       </section>
 
-      <section class="bloc" id="eclairage">
+      <section class="layout-section" id="eclairage">
         <h2>Éclairage</h2>
-        <div class="rangee">
-          <article class="carte">
-            <img src="assets/images/lampadaire.jpg" alt="Lampadaire courbé à abat-jour plissé près d’un fauteuil" loading="lazy">
-            <div class="carte-texte">
-              <h3>Lampadaire Lune</h3>
-              <p class="prix">185&nbsp;€</p>
+        <div class="layout-card-row">
+          <article class="product-card">
+            <img class="product-card__image" src="assets/images/lampadaire.jpg" alt="Lampadaire courbé à abat-jour plissé près d’un fauteuil" loading="lazy">
+            <div class="product-card__body">
+              <h3 class="product-card__title">Lampadaire Lune</h3>
+              <p class="product-card__price">185&nbsp;€</p>
               <a href="produit.html#lampadaire-lune" aria-label="Voir la fiche – Lampadaire Lune">Voir la fiche</a>
             </div>
           </article>
@@ -96,10 +106,10 @@
     </div>
   </main>
 
-  <footer class="pied">
-    <div class="conteneur">
-      <p><strong>Maison Élégance</strong> · Projet universitaire fictif</p>
-      <a href="contact.html">Nous contacter</a>
+  <footer class="site-footer">
+    <div class="layout-container">
+      <p class="site-footer__copy"><strong>Maison Élégance</strong> · Projet universitaire fictif</p>
+      <a class="site-footer__link" href="contact.html">Nous contacter</a>
     </div>
   </footer>
 </body>

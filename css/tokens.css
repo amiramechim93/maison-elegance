@@ -1,0 +1,171 @@
+/* Niveau 1 : couleurs, dimensions et valeurs brutes. */
+:root {
+  --ivory-0: #fffdf9;
+  --ivory-50: #faf8f4;
+  --beige-100: #e8dfd3;
+  --beige-200: #ded3c5;
+  --beige-250: #ddcfc0;
+  --beige-300: #c7ad94;
+  --taupe-600: #78634e;
+  --taupe-700: #6d594b;
+  --brown-700: #4a3528;
+  --brown-800: #39291f;
+  --brown-850: #352d28;
+  --brown-900: #2d2723;
+  --gray-900: #24211f;
+  --gray-950: #1b1816;
+
+  --font-georgia: Georgia, serif;
+  --font-arial: Arial, sans-serif;
+  --type-75: 0.875rem;
+  --type-100: 1rem;
+  --type-125: 1.2rem;
+  --type-150: 1.4rem;
+  --type-175: 1.65rem;
+  --type-200: 2rem;
+  --type-250: 2.35rem;
+  --type-300: 3rem;
+  --type-350: 3.4rem;
+  --leading-compact: 1.15;
+  --leading-relaxed: 1.6;
+  --weight-400: 400;
+  --weight-700: 700;
+
+  --size-1: 0.25rem;
+  --size-2: 0.5rem;
+  --size-3: 0.75rem;
+  --size-4: 1rem;
+  --size-5: 1.25rem;
+  --size-6: 1.5rem;
+  --size-7: 1.75rem;
+  --size-8: 2.5rem;
+  --size-9: 3.5rem;
+  --radius-2: 0.25rem;
+  --radius-3: 0.5rem;
+  --radius-4: 0.75rem;
+  --radius-full: 999px;
+  --shadow-warm: 0 2px 8px rgb(74 53 40 / 7%);
+  --shadow-warm-raised: 0 8px 20px rgb(74 53 40 / 13%);
+  --shadow-dark: 0 2px 8px rgb(0 0 0 / 18%);
+  --shadow-dark-raised: 0 8px 20px rgb(0 0 0 / 30%);
+  --duration-0: 0ms;
+  --duration-150: 150ms;
+  --duration-200: 200ms;
+  --curve-gentle: cubic-bezier(0.2, 0.65, 0.35, 1);
+  --offset-0: 0;
+  --offset-up-2: -2px;
+  --offset-down-1: 1px;
+}
+
+/* Niveau 2 : rôles utilisés dans les autres feuilles. */
+:root {
+  color-scheme: light;
+  --color-bg: var(--ivory-50);
+  --color-surface: var(--ivory-0);
+  --color-surface-muted: var(--beige-100);
+  --color-text: var(--gray-900);
+  --color-muted: var(--taupe-600);
+  --color-primary: var(--brown-700);
+  --color-primary-hover: var(--brown-800);
+  --color-on-primary: var(--ivory-50);
+  --color-border: var(--beige-200);
+  --color-border-control: var(--taupe-600);
+  --color-accent: var(--taupe-600);
+  --color-focus: var(--brown-700);
+  --color-inverse-bg: var(--brown-800);
+  --color-inverse-text: var(--ivory-50);
+  --color-badge-bg: var(--beige-100);
+  --color-badge-text: var(--brown-700);
+  --shadow-panel: var(--shadow-warm);
+  --shadow-raised: var(--shadow-warm-raised);
+
+  --font-body: var(--font-arial);
+  --font-heading: var(--font-georgia);
+  --font-size-small: var(--type-75);
+  --font-size-body: var(--type-100);
+  --font-size-lead: var(--type-125);
+  --font-size-subheading: var(--type-150);
+  --font-size-brand: var(--type-175);
+  --font-size-section: var(--type-200);
+  --font-size-compact-title: var(--type-250);
+  --font-size-page: var(--type-300);
+  --font-size-hero: var(--type-350);
+  --line-height-heading: var(--leading-compact);
+  --line-height-body: var(--leading-relaxed);
+  --font-weight-body: var(--weight-400);
+  --font-weight-strong: var(--weight-700);
+  --space-tight: var(--size-1);
+  --space-inline: var(--size-2);
+  --space-control: var(--size-3);
+  --space-flow: var(--size-4);
+  --space-card: var(--size-5);
+  --space-panel: var(--size-6);
+  --space-section-compact: var(--size-7);
+  --space-section: var(--size-8);
+  --space-page: var(--size-9);
+  --radius-control: var(--radius-2);
+  --radius-media: var(--radius-3);
+  --radius-panel: var(--radius-4);
+  --radius-badge: var(--radius-full);
+  --motion-fast: var(--duration-150);
+  --motion-normal: var(--duration-200);
+  --motion-easing: var(--curve-gentle);
+  --motion-lift: var(--offset-up-2);
+  --motion-press: var(--offset-down-1);
+}
+
+/* La préférence système s’applique en l’absence de choix manuel. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"], [data-theme="dark"]) {
+    color-scheme: dark;
+    --color-bg: var(--gray-900);
+    --color-surface: var(--brown-900);
+    --color-surface-muted: var(--brown-850);
+    --color-text: var(--ivory-50);
+    --color-muted: var(--beige-250);
+    --color-primary: var(--beige-100);
+    --color-primary-hover: var(--ivory-50);
+    --color-on-primary: var(--gray-900);
+    --color-border: var(--taupe-700);
+    --color-border-control: var(--beige-300);
+    --color-accent: var(--beige-300);
+    --color-focus: var(--beige-100);
+    --color-inverse-bg: var(--gray-950);
+    --color-inverse-text: var(--ivory-50);
+    --color-badge-bg: var(--brown-800);
+    --color-badge-text: var(--beige-100);
+    --shadow-panel: var(--shadow-dark);
+    --shadow-raised: var(--shadow-dark-raised);
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-bg: var(--gray-900);
+  --color-surface: var(--brown-900);
+  --color-surface-muted: var(--brown-850);
+  --color-text: var(--ivory-50);
+  --color-muted: var(--beige-250);
+  --color-primary: var(--beige-100);
+  --color-primary-hover: var(--ivory-50);
+  --color-on-primary: var(--gray-900);
+  --color-border: var(--taupe-700);
+  --color-border-control: var(--beige-300);
+  --color-accent: var(--beige-300);
+  --color-focus: var(--beige-100);
+  --color-inverse-bg: var(--gray-950);
+  --color-inverse-text: var(--ivory-50);
+  --color-badge-bg: var(--brown-800);
+  --color-badge-text: var(--beige-100);
+  --shadow-panel: var(--shadow-dark);
+  --shadow-raised: var(--shadow-dark-raised);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-fast: var(--duration-0);
+    --motion-normal: var(--duration-0);
+    --motion-lift: var(--offset-0);
+    --motion-press: var(--offset-0);
+  }
+}
